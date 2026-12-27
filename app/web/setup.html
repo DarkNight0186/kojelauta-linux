@@ -1,0 +1,12 @@
+<!DOCTYPE html><html lang="en" data-game="msc"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kojelauta setup</title><link rel="icon" href="/icon.svg"><link rel="stylesheet" href="/style.css"></head>
+<body><div class="setup"><h1>Kojelauta</h1><p class="lead">Your phone as the dashboard for My Summer Car and My Winter Car. This page stands in for the program's own window, which needs GTK 4.</p>
+<p id="live" role="status"><b id="title">Checking…</b><br><span class="muted" id="detail"></span></p><p id="msg" role="alert"></p>
+<section><h2>1. Set up your games</h2><div id="games"></div><div class="btns"><button class="btn quiet" id="search">Search for games</button></div>
+<details><summary>Enter a game folder yourself</summary><form id="add" class="btns"><input id="path" aria-label="Game folder" placeholder="…/steamapps/common/My Winter Car" autocomplete="off" spellcheck="false"><button class="btn quiet">Add</button></form></details></section>
+<section><h2>2. Set the Steam launch option</h2><p class="muted">Under Proton, mods only load with this line. In Steam, right-click each game, choose Properties and paste it into Launch Options.</p>
+<div class="btns"><code id="opt">WINEDLLOVERRIDES="winhttp=n,b" %command%</code><button class="btn quiet" id="copy">Copy</button></div></section>
+<section><h2>3. Connect your phone</h2><div class="phone"><img src="/api/qr.png" alt="QR code that opens the dashboard on your phone"><div><p>Scan this with your phone's camera. Phone and PC must be in the same network.</p><p class="muted" style="margin-top:10px">If the page does not open on the phone, allow TCP port <span id="port"></span> in this PC's firewall.</p>
+<div class="btns"><button class="btn quiet" data-demo="msc">Summer demo</button><button class="btn quiet" data-demo="mwc">Winter demo</button><button class="btn" data-demo="" id="stop" hidden>Stop demo</button><button class="btn quiet" id="here">Open on this PC</button></div></div></div></section>
+<section><h2>Is a gauge empty or wrong?</h2><p class="muted">Sit in that car with the engine running, then save a car report. It lists every number the game keeps for the car, so that the gauge can be pointed at the right one.</p><div class="btns"><button class="btn quiet" id="report">Save car report</button><button class="btn quiet" id="quit">Stop Kojelauta</button></div></section>
+</div><script src="/setup.js"></script></body></html>

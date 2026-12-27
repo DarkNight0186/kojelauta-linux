@@ -1,0 +1,36 @@
+Kojelauta is licensed under the GPL-3.0, see LICENSE. It contains or uses the following.
+
+==== MSCLoader (not included)
+By piotrulos, GPL-3.0, https://github.com/piotrulos/MSCModLoader. Kojelauta downloads it from there when you press "Set up".
+mod/stubs describes the parts of MSCLoader, PlayMaker and Unity that the mod calls, so that it can be built without the games.
+
+==== Game search, window and installer
+Taken from Truck Simulator Telemetry for TruckSim GPS on Linux, GPL-3.0,
+https://github.com/DarkNight0186/trucksim-gps-linux
+
+==== go-qrcode (app/, https://github.com/skip2/go-qrcode)
+Copyright (c) 2014 Tom Harwood
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+==== Go standard library
+Copyright 2009 The Go Authors. BSD 3-Clause, https://go.dev/LICENSE
+
+==== GTK 4
+The window uses the GTK 4 of your system, LGPL-2.1 or later, https://www.gtk.org

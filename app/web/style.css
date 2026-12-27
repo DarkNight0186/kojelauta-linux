@@ -1,0 +1,61 @@
+:root{--bg:#13100e;--face:#1c1714;--edge:#3a312b;--mark:#f3e9d2;--dim:#a39682;--hot:#ff6a1f;--ok:#d9c37a;--bad:#ff5436;
+--f:"Bahnschrift","DIN Alternate","Roboto Condensed","sans-serif-condensed","Arial Narrow",system-ui,sans-serif}
+[data-game=mwc]{--bg:#0a1012;--face:#101a1c;--edge:#27393c;--mark:#c4f5e4;--dim:#7fa39c;--hot:#ff4f3d;--ok:#6fd8b8;--bad:#ff5a4a}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--mark);font-family:var(--f);-webkit-tap-highlight-color:transparent}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+:focus-visible{outline:2px solid var(--hot);outline-offset:2px}
+[hidden]{display:none!important}
+/* phone dashboard */
+.dash{height:100vh;height:100dvh;display:flex;flex-direction:column;overflow:hidden;user-select:none;
+padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+header{display:flex;justify-content:space-between;align-items:center;padding:10px 18px 4px;font-size:17px;min-height:42px}
+#car{font-weight:600;font-size:20px}#clock{font-variant-numeric:tabular-nums;color:var(--dim)}
+main{flex:1;min-height:0;position:relative}
+.view{position:absolute;inset:0;overflow:auto}
+nav{display:flex;border-top:1px solid var(--edge)}
+nav button{flex:1;min-height:52px;font-size:17px;color:var(--dim)}
+nav button[aria-selected=true]{color:var(--mark);box-shadow:inset 0 3px var(--hot)}
+#drive{display:grid;overflow:hidden;gap:6px;padding:6px 12px 10px;
+grid-template:"speed speed" minmax(0,5fr) "mid mid" auto "rpm small" minmax(0,3fr)/1.25fr 1fr}
+#speed{grid-area:speed}#rpm{grid-area:rpm}
+.dial{min-width:0;min-height:0;display:flex;justify-content:center;align-items:center}
+.dial svg{width:100%;height:100%;display:block}
+.dial text{fill:var(--mark);font-family:var(--f);text-anchor:middle;dominant-baseline:central}
+.dial .unit{fill:var(--dim)}.dial .rim{fill:var(--face);stroke:var(--edge);stroke-width:1.5}
+.dial .tick{stroke:var(--mark)}.dial .red{stroke:var(--bad)}.dial .needle{fill:var(--hot)}.dial .hub{fill:var(--edge)}
+.off .needle,.off .val{opacity:.25}
+.mid{grid-area:mid;display:flex;justify-content:center;align-items:center;gap:18px}
+#gear{font-size:58px;font-weight:700;line-height:1;min-width:70px;text-align:center;border:1.5px solid var(--edge);border-radius:12px;padding:6px 12px;background:var(--face)}
+#belt{color:var(--bad);font-size:17px}
+.small{grid-area:small;display:flex;flex-direction:column;gap:6px;min-height:0}.small .dial{flex:1}
+.list{padding:10px 18px 24px;max-width:760px;margin:0 auto}
+.list h2{font-size:22px;margin:6px 0 4px}.list p{color:var(--dim);line-height:1.45;font-size:16px;max-width:60ch}
+.row{display:grid;grid-template-columns:minmax(0,1fr) 42% 58px;gap:12px;align-items:center;min-height:44px;border-bottom:1px solid var(--edge);font-size:18px}
+.row span:last-child{text-align:right;font-variant-numeric:tabular-nums}
+.row.plain{grid-template-columns:1fr auto}
+.bar{height:10px;border-radius:5px;background:var(--edge);overflow:hidden}.bar i{display:block;height:100%;background:var(--ok);border-radius:5px}
+.low .bar i{background:var(--bad)}.low span:last-child{color:var(--bad)}
+#wait{position:absolute;inset:0;background:var(--bg);display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:10px;padding:30px}
+#wait b{font-size:26px}#wait p{color:var(--dim);font-size:17px;line-height:1.5;max-width:34ch}
+@media (orientation:landscape){
+#drive{grid-template:"speed mid rpm" minmax(0,3fr) "speed small rpm" minmax(0,2fr)/1fr minmax(200px,.8fr) 1fr}
+.mid{flex-direction:column;gap:8px}.small{flex-direction:row}
+header{min-height:34px;padding:6px 18px 0}nav button{min-height:44px}}
+/* setup page */
+.setup{max-width:900px;margin:0 auto;padding:40px 24px 60px;font-size:18px;line-height:1.5}
+.setup h1{font-size:40px;line-height:1.1}.setup h2{font-size:23px;margin-bottom:6px}
+.setup .lead{color:var(--dim);margin:8px 0 28px}
+.setup section{border-top:1px solid var(--edge);padding:24px 0}
+.game{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:14px 0;flex-wrap:wrap}
+.game+.game{border-top:1px solid var(--edge)}.game div{flex:1;min-width:260px}.game b{font-size:20px}
+.muted{color:var(--dim);overflow-wrap:anywhere}.game small{font-size:15px}
+.btn{background:var(--mark);color:var(--bg);border-radius:8px;padding:10px 18px;font-weight:600;min-height:44px}
+.btn.quiet{background:none;color:var(--mark);box-shadow:inset 0 0 0 1px var(--edge);font-weight:400}
+.btn:disabled{opacity:.5}.btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+.setup a{color:var(--hot)}code{background:var(--face);border:1px solid var(--edge);border-radius:6px;padding:8px 12px;display:inline-block;font:15px ui-monospace,monospace;overflow-wrap:anywhere}
+.phone{display:flex;gap:28px;align-items:center;flex-wrap:wrap}.phone img{width:210px;border-radius:12px;display:block}.phone div{flex:1;min-width:260px}
+#live.on b{color:var(--ok)}#msg{color:var(--bad);min-height:1.5em}
+@media(max-width:600px){.setup{padding-top:24px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
+.setup details{margin-top:14px}.setup summary{cursor:pointer;color:var(--dim)}.setup input{flex:1;min-width:240px;min-height:44px;font:inherit;color:inherit;background:var(--face);border:1px solid var(--edge);border-radius:8px;padding:8px 12px}

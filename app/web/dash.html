@@ -1,0 +1,13 @@
+<!DOCTYPE html><html lang="en" data-game="msc"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#13100e">
+<title>Kojelauta</title><link rel="icon" href="/icon.svg"><link rel="stylesheet" href="/style.css"></head>
+<body class="dash"><header><span id="car"></span><span id="clock"></span></header>
+<main>
+<div class="view" id="drive"><div class="dial" id="speed"></div><div class="mid"><div id="gear" aria-label="Gear">–</div><div id="belt" hidden>Seatbelt off</div></div>
+<div class="dial" id="rpm"></div><div class="small"><div class="dial" id="fuel"></div><div class="dial" id="temp"></div></div></div>
+<div class="view" id="condition" hidden><div class="list"><h2>Car condition</h2><div id="parts"></div></div></div>
+<div class="view" id="you" hidden><div class="list"><h2>You</h2><div id="needs"></div></div></div>
+<div id="wait"><b id="waitTitle">Connecting…</b><p id="waitText"></p></div>
+</main>
+<nav role="tablist"><button role="tab" data-v="drive" aria-selected="true">Drive</button><button role="tab" data-v="condition" aria-selected="false">Condition</button><button role="tab" data-v="you" aria-selected="false">You</button></nav>
+<script src="/dash.js"></script></body></html>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Dashboard gauge">
+<rect x="8" y="8" width="240" height="240" rx="54" fill="#1b2630"/>
+<g fill="none" stroke-width="17" stroke-linecap="round"><path d="M69 197a83 83 0 1 1 118 0" stroke="#eef1f3"/><path d="M210 124a83 83 0 0 1-23 73" stroke="#f2a73b"/></g>
+<g stroke="#8b98a5" stroke-width="8" stroke-linecap="round"><path d="M76 138h9M91 101l7 7M128 86v9"/></g>
+<path d="M121 131l45-48a5 5 0 0 1 8 7l-37 54z" fill="#f2a73b"/><circle cx="128" cy="138" r="18" fill="#f2a73b"/>
+<rect x="100" y="183" width="56" height="22" rx="7" fill="#eef1f3"/><g fill="#1b2630"><rect x="117" y="183" width="4" height="22"/><rect x="135" y="183" width="4" height="22"/></g>
+</svg>
